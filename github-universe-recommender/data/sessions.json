@@ -1,0 +1,14 @@
+[
+  {"id":"s01","title":"Copilot agent mode in practice","track":"AI","level":"intermediate","day":1,"start":"09:30","end":"10:15","tags":["copilot","agents","ai","productivity"],"roles":["developer","engineering manager"]},
+  {"id":"s02","title":"Building custom agents with MCP","track":"AI","level":"advanced","day":1,"start":"10:30","end":"11:15","tags":["mcp","agents","ai","extensibility"],"roles":["developer","architect"]},
+  {"id":"s03","title":"Getting started with GitHub Copilot","track":"AI","level":"beginner","day":1,"start":"10:30","end":"11:15","tags":["copilot","ai","onboarding"],"roles":["developer","student"]},
+  {"id":"s04","title":"Securing your supply chain with Dependabot","track":"Security","level":"intermediate","day":1,"start":"11:30","end":"12:15","tags":["security","dependabot","supply chain"],"roles":["developer","security engineer"]},
+  {"id":"s05","title":"Code scanning and Copilot Autofix","track":"Security","level":"intermediate","day":1,"start":"13:30","end":"14:15","tags":["security","codeql","copilot","ai"],"roles":["security engineer","developer"]},
+  {"id":"s06","title":"Actions at scale: reusable workflows","track":"DevOps","level":"advanced","day":1,"start":"14:30","end":"15:15","tags":["actions","ci","automation","platform"],"roles":["devops engineer","architect"]},
+  {"id":"s07","title":"Actions 101: your first pipeline","track":"DevOps","level":"beginner","day":2,"start":"09:30","end":"10:15","tags":["actions","ci","automation","onboarding"],"roles":["developer","student","devops engineer"]},
+  {"id":"s08","title":"Platform engineering with GitHub","track":"DevOps","level":"advanced","day":2,"start":"10:30","end":"11:15","tags":["platform","actions","governance"],"roles":["architect","devops engineer","engineering manager"]},
+  {"id":"s09","title":"Measuring developer productivity with Copilot metrics","track":"Leadership","level":"intermediate","day":2,"start":"11:30","end":"12:15","tags":["copilot","metrics","productivity","governance"],"roles":["engineering manager"]},
+  {"id":"s10","title":"Open source maintainers panel","track":"Community","level":"beginner","day":2,"start":"13:30","end":"14:15","tags":["open source","community","maintainers"],"roles":["developer","student","maintainer"]},
+  {"id":"s11","title":"Codespaces and dev containers for teams","track":"DevOps","level":"intermediate","day":2,"start":"14:30","end":"15:15","tags":["codespaces","devcontainers","onboarding","productivity"],"roles":["developer","devops engineer"]},
+  {"id":"s12","title":"Keynote: the future of software with AI","track":"Keynote","level":"beginner","day":1,"start":"09:00","end":"09:30","tags":["ai","copilot","future"],"roles":["developer","engineering manager","architect","student","security engineer","devops engineer"]}
+]
