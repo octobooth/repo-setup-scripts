@@ -1,0 +1,25 @@
+{
+  "name": "github-universe-recommender",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "test": "node --test tests/",
+    "recommend": "tsx src/run.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "mastra": "latest",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
